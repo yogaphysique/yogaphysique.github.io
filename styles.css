@@ -949,3 +949,1057 @@ html {
   }
 
 }
+
+
+/* STACKED TRAINING BUTTONS
+   Keep the original button's layout footprint so the grid stays put. */
+
+.training-actions {
+  position: relative;
+  display: inline-flex;
+  top: -7px;
+}
+
+.training-actions .training-button {
+  padding-top: 7px;
+  padding-bottom: 7px;
+  margin-bottom: 12px;
+}
+
+.consultation-button {
+  position: absolute;
+  top: 43px;
+  left: 0;
+  right: 0;
+  height: 31px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #000;
+  border-radius: 30px;
+
+  background: transparent;
+  color: #000;
+
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+
+  white-space: nowrap;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.consultation-button:hover {
+  background: #e4e4e4;
+  transform: translateY(-2px);
+}
+
+
+/* STACKED TRAINING BUTTONS — MOBILE */
+@media (max-width: 768px) {
+
+  .training-actions {
+    grid-column: 1;
+    grid-row: 7;
+
+    align-self: end;
+    min-width: 0;
+
+    height: 41px;
+    top: -30px;
+  }
+
+  .training-actions .training-button {
+    align-self: start;
+    margin: 0;
+
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+
+  .consultation-button {
+    top: 41px;
+    height: 30px;
+
+    font-size: clamp(10px, 2.8vw, 13px);
+  }
+
+}
+
+
+/* STACKED TRAINING BUTTONS — SMALL PHONES */
+@media (max-width: 365px) {
+
+  .training-actions {
+    top: -20px;
+  }
+
+  .training-actions .training-button {
+    padding-top: 6.5px;
+    padding-bottom: 6.5px;
+  }
+
+  .consultation-button {
+    top: 35px;
+    height: 26px;
+  }
+
+}/* GENERAL */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* HAMBURGER */
+.menu-toggle {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  width: 28px;
+  height: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.menu-toggle span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: #333;
+  border-radius: 2px;
+}
+
+
+/* MENU */
+.menu {
+  position: fixed;
+  top: 60px;
+  left: 20px;
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(6px);
+  border-radius: 8px;
+  padding: 15px;
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+
+/* HERO */
+.hero {
+  width: 100%;
+  height: 100vh;
+  background: black;
+}
+
+.hero video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* REVIEWS SECTION */
+.reviews-section {
+  padding: 12px 0 0;
+  background: #fff;
+}
+
+
+/* GOOGLE RATING AND LINK */
+.google-rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+  margin: 0 15px 5px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.google-rating-star {
+  color: #fbbc04;
+  font-size: 15px;
+  line-height: 1;
+}
+
+.google-rating-score {
+  font-size: 15px;
+  font-weight: 700;
+  color: #000;
+}
+
+.google-rating-separator {
+  font-size: 15px;
+  color: #aaa;
+  margin: 0 3px;
+}
+
+.google-reviews-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  color: #000;
+  text-decoration: none;
+
+  font-size: 15px;
+
+  transition: opacity 0.2s ease;
+}
+
+.google-reviews-link:hover {
+  opacity: 0.7;
+}
+
+.google-g-logo {
+  display: inline-block;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1;
+
+  background: conic-gradient(
+    #4285f4 0deg 85deg,
+    #34a853 85deg 165deg,
+    #fbbc05 165deg 215deg,
+    #ea4335 215deg 290deg,
+    #4285f4 290deg 360deg
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.google-reviews-text {
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+
+/* REVIEWS */
+.reviews {
+  display: flex;
+  gap: 20px;
+
+  padding: 10px 40px 12px;
+
+  overflow-x: auto;
+}
+
+.review {
+  flex: 0 0 320px;
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.text {
+  line-height: 1.5;
+  max-height: 120px;
+  overflow: hidden;
+  position: relative;
+}
+
+.text::after {
+  content: "...";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #f5f5f5;
+  padding-left: 5px;
+}
+
+.review.open .text {
+  max-height: none;
+}
+
+.review.open .text::after {
+  display: none;
+}
+
+.stars {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.name {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+
+/* LOGOS */
+.logos {
+  overflow: hidden;
+  padding: 12px 0;
+  background: white;
+}
+
+.logos-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+}
+
+.logo-set {
+  display: flex;
+  gap: 60px;
+  padding-right: 60px;
+}
+
+.logo-set img {
+  height: 60px;
+  width: auto;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+/* PRIVATE TRAINING SECTION */
+.training-section {
+  padding: 15px 35px 20px;
+  background: #fff;
+}
+
+.training-box {
+  max-width: 1400px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.85fr);
+  gap: 30px;
+
+  align-items: center;
+
+  background: #f1f1f1;
+  border-radius: 26px;
+
+  padding: 28px 40px;
+  box-sizing: border-box;
+}
+
+
+/* TRAINING TEXT */
+.training-content {
+  min-width: 0;
+}
+
+.training-headline {
+  font-family: -apple-system, BlinkMacSystemFont,
+               'Helvetica Neue', Arial, sans-serif;
+
+  font-size: clamp(27px, 2.5vw, 35px);
+  line-height: 1.15;
+  font-weight: 800;
+
+  margin: 0 0 8px;
+  letter-spacing: -0.8px;
+}
+
+.training-intro {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(15px, 1.25vw, 18px);
+  font-style: italic;
+  line-height: 1.4;
+
+  margin: 0 0 18px;
+  max-width: 650px;
+}
+
+.training-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(23px, 2vw, 29px);
+  line-height: 1.2;
+  font-weight: 700;
+
+  margin: 0 0 12px;
+  letter-spacing: 0.4px;
+}
+
+.training-divider {
+  width: 100%;
+  height: 1px;
+
+  background: #ccc;
+  margin-bottom: 13px;
+}
+
+.training-description {
+  font-size: 14px;
+  line-height: 1.45;
+
+  margin: 0 0 17px;
+  max-width: 700px;
+}
+
+
+/* TRAINING BENEFITS */
+.training-benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 17px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.training-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.check-icon {
+  flex: 0 0 24px;
+
+  width: 24px;
+  height: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #000;
+  color: #fff;
+
+  border-radius: 50%;
+
+  font-size: 16px;
+  font-weight: 400;
+}
+
+
+/* TRAINING AVAILABILITY */
+.training-availability {
+  font-size: 16px;
+  font-style: italic;
+
+  margin: 0 0 14px;
+}
+
+
+/* TRAINING BOOKING BUTTON */
+.training-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+
+  background: #000;
+  color: #fff;
+
+  padding: 13px 23px;
+
+  border-radius: 30px;
+
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.training-button:hover {
+  background: #333;
+  transform: translateY(-2px);
+}
+
+.button-arrow {
+  font-size: 23px;
+  line-height: 1;
+  font-weight: 400;
+}
+
+
+/* TRAINING IMAGES */
+.training-visuals {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+
+  gap: 14px;
+  min-width: 0;
+}
+
+.training-photo {
+  width: 100%;
+  max-width: 300px;
+  align-self: flex-end;
+}
+
+.training-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+/* WORKOUT TRACKER */
+.training-tracker {
+  width: calc(100% + 190px);
+  max-width: 650px;
+  align-self: flex-end;
+}
+
+.training-tracker-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #555;
+
+  text-align: left;
+  margin: 0 0 7px;
+}
+
+.training-spreadsheet {
+  width: 100%;
+  height: 145px;
+
+  overflow: hidden;
+
+  border: 1px solid #c5c5c5;
+  border-radius: 14px;
+
+  background: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+
+  box-sizing: border-box;
+}
+
+.training-spreadsheet img {
+  display: block;
+
+  width: 115%;
+  max-width: none;
+  height: auto;
+
+  object-position: left center;
+}
+
+
+/* YOUTUBE SECTION */
+.video-section {
+  padding: 0 0 35px;
+  text-align: center;
+  background: #fff;
+}
+
+.video-wrapper {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.video-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+
+/* YOUTUBE ATTACHED TAB */
+.youtube-button {
+  position: relative;
+  display: inline-block;
+
+  margin: -1px auto 0;
+  padding: 15px 30px;
+
+  background: #ff0000;
+  color: #fff;
+
+  border-radius: 0 0 16px 16px;
+
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.4;
+
+  box-shadow: 0 5px 12px rgba(0,0,0,0.12);
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.youtube-button:hover {
+  background: #e60000;
+  transform: translateY(3px);
+  box-shadow: 0 7px 16px rgba(0,0,0,0.15);
+}
+
+
+/* FOOTER */
+.site-footer {
+  background: #fff;
+  border-top: 1px solid #e5e5e5;
+
+  padding: 28px 30px 18px;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+}
+
+
+/* FOOTER EMAIL */
+.footer-contact a {
+  color: #333;
+  text-decoration: none;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  transition: color 0.2s ease;
+}
+
+.footer-contact a:hover {
+  color: #777;
+}
+
+
+/* FOOTER SOCIAL ICONS */
+.footer-socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+}
+
+.footer-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  transition: transform 0.2s ease;
+}
+
+.footer-socials a:hover {
+  transform: translateY(-3px);
+}
+
+.footer-socials img {
+  width: 42px;
+  height: 42px;
+
+  object-fit: contain;
+  display: block;
+}
+
+
+/* COPYRIGHT */
+.footer-bottom {
+  max-width: 1100px;
+  margin: 18px auto 0;
+
+  text-align: left;
+
+  font-size: 12px;
+  color: #999;
+  letter-spacing: 0.2px;
+}
+
+
+/* TABLET */
+@media (max-width: 1100px) {
+
+  .training-box {
+    gap: 25px;
+    padding: 25px;
+  }
+
+  .training-section {
+    padding: 15px 20px 20px;
+  }
+
+  .training-description {
+    font-size: 14px;
+  }
+
+  .training-benefits li {
+    font-size: 14px;
+  }
+
+  .training-photo {
+    max-width: 260px;
+  }
+
+  .training-tracker {
+    width: calc(100% + 100px);
+    max-width: 500px;
+  }
+
+  .training-spreadsheet {
+    height: 125px;
+  }
+
+}
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .hero {
+    height: auto;
+    background: none;
+  }
+
+  .hero video {
+    width: 100%;
+    height: auto;
+  }
+
+
+  /* REVIEWS MOBILE */
+  .reviews-section {
+    padding: 10px 0 0;
+  }
+
+  .google-rating {
+    gap: 6px;
+    margin: 0 10px 4px;
+    font-size: 15px;
+  }
+
+  .google-rating-star,
+  .google-rating-score,
+  .google-rating-separator,
+  .google-g-logo,
+  .google-reviews-text {
+    font-size: 15px;
+  }
+
+  .google-reviews-link {
+    gap: 5px;
+    font-size: 15px;
+  }
+
+  .reviews {
+    padding: 8px 20px 10px;
+  }
+
+  .review {
+    flex: 0 0 85%;
+  }
+
+
+  /* LOGOS MOBILE */
+  .logo-set img {
+    height: 45px;
+  }
+
+  .logos {
+    padding: 12px 0;
+  }
+
+
+  /* TRAINING MOBILE */
+  .training-section {
+    padding: 10px 10px 14px;
+  }
+
+  .training-box {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    column-gap: 12px;
+    row-gap: 0;
+
+    padding: 17px 17px 18px;
+    border-radius: 18px;
+
+    align-items: center;
+  }
+
+  /* FLATTEN WRAPPERS FOR MOBILE GRID */
+  .training-content,
+  .training-visuals {
+    display: contents;
+  }
+
+  .training-headline,
+  .training-intro,
+  .training-title,
+  .training-divider,
+  .training-description,
+  .training-benefits,
+  .training-tracker {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+
+
+  /* MOBILE HEADLINE */
+  .training-headline {
+    grid-row: 1;
+
+    font-size: 25px;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+
+    margin: 0 0 7px;
+  }
+
+  .training-intro {
+    grid-row: 2;
+
+    font-size: 14px;
+    line-height: 1.35;
+
+    margin: 0 0 15px;
+  }
+
+
+  /* MOBILE SERVICE HEADING */
+  .training-title {
+    grid-row: 3;
+
+    font-size: clamp(12px, 3.5vw, 15px);
+    line-height: 1.2;
+    letter-spacing: -0.55px;
+
+    white-space: nowrap;
+    text-align: center;
+
+    margin: 0 0 12px;
+  }
+
+  .training-divider {
+    grid-row: 4;
+    margin-bottom: 11px;
+  }
+
+  .training-description {
+    grid-row: 5;
+
+    font-size: 13px;
+    line-height: 1.4;
+
+    margin: 0 0 14px;
+  }
+
+
+  /* MOBILE BENEFITS */
+  .training-benefits {
+    grid-row: 6;
+
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .training-benefits li {
+    font-size: 13px;
+    line-height: 1.25;
+    gap: 9px;
+  }
+
+  .check-icon {
+    flex: 0 0 22px;
+
+    width: 22px;
+    height: 22px;
+
+    font-size: 14px;
+  }
+
+
+  /* MOBILE BUTTON — LEFT */
+  .training-button {
+    grid-column: 1;
+    grid-row: 7;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    margin: 0;
+
+    padding: 12px 7px;
+
+    font-size: clamp(10px, 2.8vw, 13px);
+    line-height: 1.2;
+
+    gap: 5px;
+    white-space: nowrap;
+
+    align-self: end;
+  }
+
+  .button-arrow {
+    font-size: 17px;
+    flex-shrink: 0;
+  }
+
+
+  /* AVAILABILITY — DIRECTLY BELOW BUTTON */
+  .training-availability {
+    grid-column: 1;
+    grid-row: 8;
+
+    font-size: 11px;
+    line-height: 1.35;
+
+    text-align: center;
+
+    margin: 8px 0 0;
+    align-self: start;
+  }
+
+
+  /* MEDITATION PHOTO — RIGHT */
+  .training-photo {
+    grid-column: 2;
+    grid-row: 7 / span 2;
+
+    width: 100%;
+    max-width: 150px;
+
+    justify-self: end;
+    align-self: center;
+  }
+
+  .training-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+
+  /* MOBILE TRACKER — FULL WIDTH BELOW */
+  .training-tracker {
+    grid-column: 1 / -1;
+    grid-row: 9;
+
+    width: 100%;
+    max-width: none;
+
+    margin-top: 15px;
+    justify-self: stretch;
+    align-self: stretch;
+  }
+
+  .training-tracker-label {
+    font-size: 11px;
+    line-height: 1.3;
+
+    text-align: center;
+    margin-bottom: 6px;
+  }
+
+  .training-spreadsheet {
+    width: 100%;
+    height: 100px;
+
+    border-radius: 12px;
+  }
+
+  .training-spreadsheet img {
+    width: 125%;
+    max-width: none;
+    height: auto;
+  }
+
+
+  /* YOUTUBE MOBILE */
+  .video-section {
+    padding: 0 0 30px;
+  }
+
+  .youtube-button {
+    padding: 13px 24px;
+    font-size: 14px;
+  }
+
+
+  /* FOOTER MOBILE */
+  .site-footer {
+    padding: 25px 20px 20px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .footer-contact a {
+    font-size: 14px;
+  }
+
+  .footer-socials {
+    gap: 24px;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 24px;
+  }
+
+}
